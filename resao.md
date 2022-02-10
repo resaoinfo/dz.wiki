@@ -12,4 +12,4 @@
 ## 国际永久域名（需翻墙访问）：<a href="https://www.resao.com/" target="_blank">www.resao.com</a>
 
 ### 邮箱找回网址
-### 📧 邮箱联系方式:发送邮件resaodz@gmail.com
+### 📧 邮箱联系方式:发送邮件resaodz@gmail.com （发送任意内容获取最新地址）
