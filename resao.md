@@ -1,8 +1,8 @@
 ## 熱骚最新地址發布
 ### ⭐️ 👉 地址：[點擊進入網站](https://www.toplinkrs.com/365/)
-### 地址發布頁一：https://rbdizhi.com/12/
-### 備用發布頁一：https://github.com/qzavtv/rb/wiki/91rb
-### 備用發布頁二：https://91rb.neocities.org/
+### 地址發布頁一：https://rsdizhi.com/12/
+### 備用發布頁一：https://github.com/resaoinfo/dz/wiki/resao
+### 備用發布頁二：https://bitbucket.org/resao91/wz/wiki/Home
 ### ‼️‼️長按復製到瀏覽器裏面訪問以上網址‼️‼️
 ### ‼️‼️如果打不開，推薦使用谷歌瀏覽器訪問‼️‼️
 ### ‼️請使用Ctrl+D進行收藏本站!|電腦/Ipad/手機在線播放‼️
