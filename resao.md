@@ -1,5 +1,5 @@
 ## 熱骚最新地址發布
-### ⭐️ 👉 地址：[點擊進入網站](https://www.toplinkrs.com/365/)
+### ⭐️ 👉 地址：[點擊進入網站](https://go.toplinkers.com/fb.html)
 ### 地址發布頁一：https://rsdizhi.com/12/
 ### 備用發布頁一：https://github.com/resaoinfo/dz/wiki/resao
 ### 備用發布頁二：https://bitbucket.org/resao91/wz/wiki/Home
